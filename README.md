@@ -36,7 +36,6 @@
 |  **GitHub Integration** | Fetches your public repos and generates context-aware questions |
 |  **Google OAuth** | One-click sign-in, no passwords required |
 |  **Interview Sessions** | Each session is stored in PostgreSQL for review and scoring |
-|  **Real-time Sync** | Socket.IO for live collaboration and event streaming |
 
 ---
 
