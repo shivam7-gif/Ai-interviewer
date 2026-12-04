@@ -90,7 +90,6 @@ npm run docker:up
 docker compose exec backend npx prisma migrate deploy
 ```
 
-Visit **http://localhost** 🎉
 
 ---
 
