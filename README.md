@@ -11,7 +11,6 @@
     <img src="https://img.shields.io/badge/PostgreSQL-16-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
   </p>
   <p>
-    <a href="#-features">Features</a> ··
 
   </p>
 </div>
