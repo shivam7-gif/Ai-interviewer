@@ -32,7 +32,6 @@
 |  **Monaco Code Editor** | VS Code-grade editor with syntax highlighting for 15+ languages |
 |  **GitHub Integration** | Fetches your public repos and generates context-aware questions |
 |  **Google OAuth** | One-click sign-in, no passwords required |
-|  **Interview Sessions** | Each session is stored in PostgreSQL for review and scoring |
 
 ---
 
