@@ -81,7 +81,7 @@
 # 1. Copy root environment template
 cp .env.example .env
 
-# 2. Start PostgreSQL, Backend, and Frontend in Docker
+# 2. Start PostgreSQL, Backend in Docker
 npm run docker:up
 
 # 3. Apply database migrations
