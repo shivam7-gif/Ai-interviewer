@@ -8,7 +8,6 @@
     <img src="https://img.shields.io/badge/Node.js-20+-339933?style=flat-square&logo=node.js&logoColor=white" />
     <img src="https://img.shields.io/badge/LiveKit-WebRTC-E0314B?style=flat-square&logo=webrtc&logoColor=white" />
     <img src="https://img.shields.io/badge/Prisma-ORM-2D3748?style=flat-square&logo=prisma&logoColor=white" />
-    <img src="https://img.shields.io/badge/PostgreSQL-16-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
   </p>
   <p>
 
